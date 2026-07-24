@@ -1,0 +1,20 @@
+# Datasets (too large for git, goes to Drive instead)
+dataset/
+border_data/raw/
+border_data/train/
+border_data/train_augmented/
+border_data/test/
+results/
+
+# Trained weights (large binaries, goes to Drive instead)
+weights/*.pth
+*.tflite
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Logs (keep the small JSON histories, skip generated plots if large)
+logs/*.png
